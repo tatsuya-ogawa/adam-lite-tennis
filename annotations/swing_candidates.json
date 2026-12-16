@@ -1,0 +1,2898 @@
+{
+ "clips": {
+  "ct1_02_26_2026_16_30_court1_000058_0362": [],
+  "ct1_02_26_2026_16_30_court1_000058_0743": [],
+  "ct1_02_26_2026_16_30_court1_000232_0589": [],
+  "ct1_02_26_2026_16_30_court1_000232_0792": [],
+  "ct1_02_26_2026_16_30_court1_000232_1089": [],
+  "ct1_02_26_2026_16_30_court1_000232_1281": [
+   {
+    "frame": 102,
+    "kind": "forehand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_000232_1356": [],
+  "ct1_02_26_2026_16_30_court1_000232_1473": [
+   {
+    "frame": 141,
+    "kind": "forehand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_000290_0403": [
+   {
+    "frame": 59,
+    "kind": "forehand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_000290_0603": [],
+  "ct1_02_26_2026_16_30_court1_000290_0799": [],
+  "ct1_02_26_2026_16_30_court1_000290_0886": [
+   {
+    "frame": 130,
+    "kind": "forehand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_000290_0983": [],
+  "ct1_02_26_2026_16_30_court1_000290_1318": [],
+  "ct1_02_26_2026_16_30_court1_000290_1404": [
+   {
+    "frame": 123,
+    "kind": "forehand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_000348_0668": [
+   {
+    "frame": 64,
+    "kind": "backhand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_000348_0863": [],
+  "ct1_02_26_2026_16_30_court1_000348_1249": [],
+  "ct1_02_26_2026_16_30_court1_000406_1222": [],
+  "ct1_02_26_2026_16_30_court1_000406_1390": [],
+  "ct1_02_26_2026_16_30_court1_000464_0000": [],
+  "ct1_02_26_2026_16_30_court1_000464_0201": [
+   {
+    "frame": 429,
+    "kind": "forehand"
+   },
+   {
+    "frame": 494,
+    "kind": "forehand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_000464_0610": [
+   {
+    "frame": 113,
+    "kind": "backhand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_000522_0000": [],
+  "ct1_02_26_2026_16_30_court1_000522_0173": [
+   {
+    "frame": 458,
+    "kind": "forehand"
+   },
+   {
+    "frame": 519,
+    "kind": "forehand"
+   },
+   {
+    "frame": 636,
+    "kind": "forehand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_000522_0799": [
+   {
+    "frame": 104,
+    "kind": "forehand"
+   },
+   {
+    "frame": 272,
+    "kind": "backhand"
+   },
+   {
+    "frame": 425,
+    "kind": "backhand"
+   },
+   {
+    "frame": 667,
+    "kind": "forehand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_000522_1541": [],
+  "ct1_02_26_2026_16_30_court1_000580_0119": [
+   {
+    "frame": 128,
+    "kind": "forehand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_000580_1125": [],
+  "ct1_02_26_2026_16_30_court1_000580_1233": [],
+  "ct1_02_26_2026_16_30_court1_000696_0529": [],
+  "ct1_02_26_2026_16_30_court1_000696_0779": [
+   {
+    "frame": 193,
+    "kind": "forehand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_000696_1199": [
+   {
+    "frame": 113,
+    "kind": "forehand"
+   },
+   {
+    "frame": 310,
+    "kind": "forehand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_000696_1674": [],
+  "ct1_02_26_2026_16_30_court1_000870_1147": [
+   {
+    "frame": 11,
+    "kind": "backhand"
+   },
+   {
+    "frame": 257,
+    "kind": "backhand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_000870_1474": [
+   {
+    "frame": 372,
+    "kind": "backhand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_000928_0322": [],
+  "ct1_02_26_2026_16_30_court1_000928_0661": [
+   {
+    "frame": 129,
+    "kind": "backhand"
+   },
+   {
+    "frame": 200,
+    "kind": "forehand"
+   },
+   {
+    "frame": 254,
+    "kind": "forehand"
+   },
+   {
+    "frame": 332,
+    "kind": "backhand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_000928_1038": [],
+  "ct1_02_26_2026_16_30_court1_000986_1136": [
+   {
+    "frame": 407,
+    "kind": "backhand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_000986_1488": [],
+  "ct1_02_26_2026_16_30_court1_000986_1707": [],
+  "ct1_02_26_2026_16_30_court1_001160_0119": [
+   {
+    "frame": 99,
+    "kind": "backhand"
+   },
+   {
+    "frame": 221,
+    "kind": "backhand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_001160_0558": [],
+  "ct1_02_26_2026_16_30_court1_001160_0711": [
+   {
+    "frame": 109,
+    "kind": "backhand"
+   },
+   {
+    "frame": 256,
+    "kind": "backhand"
+   },
+   {
+    "frame": 384,
+    "kind": "backhand"
+   },
+   {
+    "frame": 544,
+    "kind": "backhand"
+   },
+   {
+    "frame": 707,
+    "kind": "backhand"
+   },
+   {
+    "frame": 867,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1041,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1222,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1311,
+    "kind": "backhand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_001334_0000": [],
+  "ct1_02_26_2026_16_30_court1_001334_0345": [],
+  "ct1_02_26_2026_16_30_court1_001450_0044": [
+   {
+    "frame": 106,
+    "kind": "backhand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_001450_0305": [
+   {
+    "frame": 191,
+    "kind": "backhand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_001450_0566": [
+   {
+    "frame": 384,
+    "kind": "backhand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_001450_0867": [],
+  "ct1_02_26_2026_16_30_court1_001450_1485": [],
+  "ct1_02_26_2026_16_30_court1_001508_0094": [
+   {
+    "frame": 134,
+    "kind": "forehand"
+   },
+   {
+    "frame": 182,
+    "kind": "forehand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_001508_0458": [
+   {
+    "frame": 86,
+    "kind": "forehand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_001508_0693": [
+   {
+    "frame": 40,
+    "kind": "backhand"
+   },
+   {
+    "frame": 285,
+    "kind": "forehand"
+   },
+   {
+    "frame": 442,
+    "kind": "forehand"
+   },
+   {
+    "frame": 485,
+    "kind": "backhand"
+   },
+   {
+    "frame": 669,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1006,
+    "kind": "backhand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_001624_0000": [
+   {
+    "frame": 11,
+    "kind": "forehand"
+   },
+   {
+    "frame": 281,
+    "kind": "backhand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_001624_0258": [],
+  "ct1_02_26_2026_16_30_court1_001624_0377": [],
+  "ct1_02_26_2026_16_30_court1_001624_0679": [
+   {
+    "frame": 13,
+    "kind": "forehand"
+   },
+   {
+    "frame": 89,
+    "kind": "forehand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_001624_0914": [],
+  "ct1_02_26_2026_16_30_court1_001856_0164": [],
+  "ct1_02_26_2026_16_30_court1_001856_0703": [
+   {
+    "frame": 232,
+    "kind": "forehand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_001856_1089": [
+   {
+    "frame": 211,
+    "kind": "forehand"
+   },
+   {
+    "frame": 254,
+    "kind": "forehand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_001856_1300": [
+   {
+    "frame": 228,
+    "kind": "forehand"
+   },
+   {
+    "frame": 670,
+    "kind": "forehand"
+   },
+   {
+    "frame": 753,
+    "kind": "backhand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_001972_0305": [],
+  "ct1_02_26_2026_16_30_court1_001972_0615": [
+   {
+    "frame": 55,
+    "kind": "forehand"
+   },
+   {
+    "frame": 231,
+    "kind": "forehand"
+   },
+   {
+    "frame": 282,
+    "kind": "backhand"
+   },
+   {
+    "frame": 323,
+    "kind": "backhand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_001972_1064": [
+   {
+    "frame": 52,
+    "kind": "forehand"
+   },
+   {
+    "frame": 166,
+    "kind": "forehand"
+   },
+   {
+    "frame": 231,
+    "kind": "backhand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_002030_0000": [],
+  "ct1_02_26_2026_16_30_court1_002030_0342": [
+   {
+    "frame": 236,
+    "kind": "forehand"
+   },
+   {
+    "frame": 284,
+    "kind": "forehand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_002030_0625": [],
+  "ct1_02_26_2026_16_30_court1_002030_1068": [],
+  "ct1_02_26_2026_16_30_court1_002030_1232": [],
+  "ct1_02_26_2026_16_30_court1_002030_1310": [
+   {
+    "frame": 29,
+    "kind": "forehand"
+   },
+   {
+    "frame": 374,
+    "kind": "forehand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_002030_1608": [
+   {
+    "frame": 34,
+    "kind": "backhand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_002146_0074": [
+   {
+    "frame": 4,
+    "kind": "backhand"
+   }
+  ],
+  "ct1_02_26_2026_16_30_court1_002146_0235": [],
+  "ct1_02_26_2026_16_30_court1_002146_0448": [],
+  "ct1_02_26_2026_16_30_court1_002146_0655": [],
+  "ct1_02_26_2026_16_30_court1_002146_0875": [],
+  "ct1_02_26_2026_16_30_court1_002146_1003": [],
+  "ct1_02_26_2026_16_30_court1_002146_1387": [],
+  "ct1_02_26_2026_16_30_court1_002146_1551": [],
+  "ct1_02_26_2026_16_30_court1_002262_0000": [],
+  "ct2_01_23_2026_17_00_court2_000058_0430": [
+   {
+    "frame": 100,
+    "kind": "forehand"
+   },
+   {
+    "frame": 268,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_000058_0786": [
+   {
+    "frame": 193,
+    "kind": "forehand"
+   },
+   {
+    "frame": 389,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_000058_1296": [
+   {
+    "frame": 170,
+    "kind": "forehand"
+   },
+   {
+    "frame": 348,
+    "kind": "forehand"
+   },
+   {
+    "frame": 495,
+    "kind": "forehand"
+   },
+   {
+    "frame": 781,
+    "kind": "backhand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_000116_0000": [
+   {
+    "frame": 41,
+    "kind": "backhand"
+   },
+   {
+    "frame": 203,
+    "kind": "backhand"
+   },
+   {
+    "frame": 378,
+    "kind": "forehand"
+   },
+   {
+    "frame": 547,
+    "kind": "forehand"
+   },
+   {
+    "frame": 979,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1121,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1422,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1573,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1783,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1964,
+    "kind": "forehand"
+   },
+   {
+    "frame": 2236,
+    "kind": "backhand"
+   },
+   {
+    "frame": 2413,
+    "kind": "forehand"
+   },
+   {
+    "frame": 2573,
+    "kind": "backhand"
+   },
+   {
+    "frame": 2936,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_000174_0000": [
+   {
+    "frame": 36,
+    "kind": "forehand"
+   },
+   {
+    "frame": 202,
+    "kind": "forehand"
+   },
+   {
+    "frame": 353,
+    "kind": "forehand"
+   },
+   {
+    "frame": 503,
+    "kind": "backhand"
+   },
+   {
+    "frame": 656,
+    "kind": "forehand"
+   },
+   {
+    "frame": 821,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_000174_0540": [
+   {
+    "frame": 128,
+    "kind": "forehand"
+   },
+   {
+    "frame": 400,
+    "kind": "backhand"
+   },
+   {
+    "frame": 559,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_000232_0000": [
+   {
+    "frame": 231,
+    "kind": "forehand"
+   },
+   {
+    "frame": 408,
+    "kind": "forehand"
+   },
+   {
+    "frame": 570,
+    "kind": "backhand"
+   },
+   {
+    "frame": 706,
+    "kind": "forehand"
+   },
+   {
+    "frame": 877,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1223,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1675,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1819,
+    "kind": "backhand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_000290_1011": [
+   {
+    "frame": 106,
+    "kind": "forehand"
+   },
+   {
+    "frame": 428,
+    "kind": "forehand"
+   },
+   {
+    "frame": 572,
+    "kind": "forehand"
+   },
+   {
+    "frame": 749,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1082,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_000348_0350": [
+   {
+    "frame": 803,
+    "kind": "backhand"
+   },
+   {
+    "frame": 946,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1114,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1258,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1407,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1782,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1960,
+    "kind": "backhand"
+   },
+   {
+    "frame": 2321,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_000406_0000": [
+   {
+    "frame": 3,
+    "kind": "forehand"
+   },
+   {
+    "frame": 131,
+    "kind": "backhand"
+   },
+   {
+    "frame": 349,
+    "kind": "backhand"
+   },
+   {
+    "frame": 397,
+    "kind": "forehand"
+   },
+   {
+    "frame": 595,
+    "kind": "backhand"
+   },
+   {
+    "frame": 815,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1705,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1860,
+    "kind": "backhand"
+   },
+   {
+    "frame": 2145,
+    "kind": "forehand"
+   },
+   {
+    "frame": 2332,
+    "kind": "forehand"
+   },
+   {
+    "frame": 2459,
+    "kind": "forehand"
+   },
+   {
+    "frame": 2692,
+    "kind": "forehand"
+   },
+   {
+    "frame": 2952,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_000464_0000": [
+   {
+    "frame": 53,
+    "kind": "forehand"
+   },
+   {
+    "frame": 204,
+    "kind": "backhand"
+   },
+   {
+    "frame": 340,
+    "kind": "forehand"
+   },
+   {
+    "frame": 495,
+    "kind": "backhand"
+   },
+   {
+    "frame": 647,
+    "kind": "backhand"
+   },
+   {
+    "frame": 783,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1103,
+    "kind": "backhand"
+   },
+   {
+    "frame": 2138,
+    "kind": "forehand"
+   },
+   {
+    "frame": 2285,
+    "kind": "forehand"
+   },
+   {
+    "frame": 2446,
+    "kind": "forehand"
+   },
+   {
+    "frame": 2561,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_000522_0677": [
+   {
+    "frame": 423,
+    "kind": "forehand"
+   },
+   {
+    "frame": 799,
+    "kind": "forehand"
+   },
+   {
+    "frame": 993,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1178,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1367,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1720,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_000580_1657": [
+   {
+    "frame": 72,
+    "kind": "backhand"
+   },
+   {
+    "frame": 208,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_000638_1311": [
+   {
+    "frame": 81,
+    "kind": "forehand"
+   },
+   {
+    "frame": 234,
+    "kind": "backhand"
+   },
+   {
+    "frame": 409,
+    "kind": "backhand"
+   },
+   {
+    "frame": 568,
+    "kind": "forehand"
+   },
+   {
+    "frame": 760,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_000696_0000": [
+   {
+    "frame": 42,
+    "kind": "forehand"
+   },
+   {
+    "frame": 205,
+    "kind": "forehand"
+   },
+   {
+    "frame": 356,
+    "kind": "forehand"
+   },
+   {
+    "frame": 543,
+    "kind": "forehand"
+   },
+   {
+    "frame": 713,
+    "kind": "forehand"
+   },
+   {
+    "frame": 890,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1082,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1269,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1428,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1576,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1755,
+    "kind": "backhand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_000754_0559": [
+   {
+    "frame": 88,
+    "kind": "forehand"
+   },
+   {
+    "frame": 262,
+    "kind": "backhand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_000754_0828": [
+   {
+    "frame": 98,
+    "kind": "backhand"
+   },
+   {
+    "frame": 252,
+    "kind": "backhand"
+   },
+   {
+    "frame": 407,
+    "kind": "backhand"
+   },
+   {
+    "frame": 572,
+    "kind": "backhand"
+   },
+   {
+    "frame": 735,
+    "kind": "backhand"
+   },
+   {
+    "frame": 894,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1243,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1419,
+    "kind": "backhand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_000754_1725": [
+   {
+    "frame": 73,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_000812_0000": [
+   {
+    "frame": 48,
+    "kind": "forehand"
+   },
+   {
+    "frame": 258,
+    "kind": "forehand"
+   },
+   {
+    "frame": 442,
+    "kind": "backhand"
+   },
+   {
+    "frame": 596,
+    "kind": "backhand"
+   },
+   {
+    "frame": 735,
+    "kind": "backhand"
+   },
+   {
+    "frame": 872,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1014,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1152,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_000870_0000": [
+   {
+    "frame": 217,
+    "kind": "forehand"
+   },
+   {
+    "frame": 393,
+    "kind": "backhand"
+   },
+   {
+    "frame": 537,
+    "kind": "forehand"
+   },
+   {
+    "frame": 690,
+    "kind": "backhand"
+   },
+   {
+    "frame": 825,
+    "kind": "backhand"
+   },
+   {
+    "frame": 979,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1386,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1574,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1739,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1896,
+    "kind": "forehand"
+   },
+   {
+    "frame": 2047,
+    "kind": "backhand"
+   },
+   {
+    "frame": 2545,
+    "kind": "forehand"
+   },
+   {
+    "frame": 2741,
+    "kind": "backhand"
+   },
+   {
+    "frame": 2894,
+    "kind": "backhand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001160_0317": [
+   {
+    "frame": 44,
+    "kind": "forehand"
+   },
+   {
+    "frame": 269,
+    "kind": "forehand"
+   },
+   {
+    "frame": 416,
+    "kind": "forehand"
+   },
+   {
+    "frame": 594,
+    "kind": "backhand"
+   },
+   {
+    "frame": 738,
+    "kind": "forehand"
+   },
+   {
+    "frame": 886,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1045,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1191,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1321,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1918,
+    "kind": "forehand"
+   },
+   {
+    "frame": 2071,
+    "kind": "forehand"
+   },
+   {
+    "frame": 2247,
+    "kind": "backhand"
+   },
+   {
+    "frame": 2387,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001218_0000": [
+   {
+    "frame": 14,
+    "kind": "forehand"
+   },
+   {
+    "frame": 157,
+    "kind": "backhand"
+   },
+   {
+    "frame": 302,
+    "kind": "forehand"
+   },
+   {
+    "frame": 471,
+    "kind": "backhand"
+   },
+   {
+    "frame": 642,
+    "kind": "forehand"
+   },
+   {
+    "frame": 800,
+    "kind": "backhand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001218_0623": [
+   {
+    "frame": 414,
+    "kind": "forehand"
+   },
+   {
+    "frame": 569,
+    "kind": "forehand"
+   },
+   {
+    "frame": 718,
+    "kind": "forehand"
+   },
+   {
+    "frame": 866,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1017,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1330,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1475,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1627,
+    "kind": "backhand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001276_0202": [
+   {
+    "frame": 322,
+    "kind": "forehand"
+   },
+   {
+    "frame": 472,
+    "kind": "forehand"
+   },
+   {
+    "frame": 618,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1167,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1316,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1682,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1830,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1966,
+    "kind": "forehand"
+   },
+   {
+    "frame": 2350,
+    "kind": "forehand"
+   },
+   {
+    "frame": 2509,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001334_0760": [
+   {
+    "frame": 435,
+    "kind": "forehand"
+   },
+   {
+    "frame": 583,
+    "kind": "forehand"
+   },
+   {
+    "frame": 764,
+    "kind": "forehand"
+   },
+   {
+    "frame": 910,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001334_1509": [
+   {
+    "frame": 134,
+    "kind": "forehand"
+   },
+   {
+    "frame": 279,
+    "kind": "forehand"
+   },
+   {
+    "frame": 414,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001392_0000": [
+   {
+    "frame": 27,
+    "kind": "forehand"
+   },
+   {
+    "frame": 172,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001392_0368": [
+   {
+    "frame": 520,
+    "kind": "forehand"
+   },
+   {
+    "frame": 663,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001392_0975": [
+   {
+    "frame": 73,
+    "kind": "forehand"
+   },
+   {
+    "frame": 226,
+    "kind": "forehand"
+   },
+   {
+    "frame": 376,
+    "kind": "forehand"
+   },
+   {
+    "frame": 534,
+    "kind": "forehand"
+   },
+   {
+    "frame": 695,
+    "kind": "forehand"
+   },
+   {
+    "frame": 830,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1252,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001450_0000": [
+   {
+    "frame": 121,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001450_0310": [
+   {
+    "frame": 354,
+    "kind": "forehand"
+   },
+   {
+    "frame": 505,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001450_0788": [
+   {
+    "frame": 76,
+    "kind": "forehand"
+   },
+   {
+    "frame": 229,
+    "kind": "backhand"
+   },
+   {
+    "frame": 365,
+    "kind": "forehand"
+   },
+   {
+    "frame": 519,
+    "kind": "forehand"
+   },
+   {
+    "frame": 876,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1041,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1244,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1403,
+    "kind": "backhand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001508_0219": [
+   {
+    "frame": 257,
+    "kind": "forehand"
+   },
+   {
+    "frame": 409,
+    "kind": "forehand"
+   },
+   {
+    "frame": 549,
+    "kind": "forehand"
+   },
+   {
+    "frame": 688,
+    "kind": "forehand"
+   },
+   {
+    "frame": 832,
+    "kind": "backhand"
+   },
+   {
+    "frame": 992,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1232,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1393,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1550,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001508_1389": [
+   {
+    "frame": 169,
+    "kind": "forehand"
+   },
+   {
+    "frame": 322,
+    "kind": "backhand"
+   },
+   {
+    "frame": 490,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001566_0958": [
+   {
+    "frame": 479,
+    "kind": "backhand"
+   },
+   {
+    "frame": 629,
+    "kind": "backhand"
+   },
+   {
+    "frame": 779,
+    "kind": "forehand"
+   },
+   {
+    "frame": 955,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1134,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1299,
+    "kind": "backhand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001624_0000": [
+   {
+    "frame": 164,
+    "kind": "forehand"
+   },
+   {
+    "frame": 311,
+    "kind": "backhand"
+   },
+   {
+    "frame": 451,
+    "kind": "forehand"
+   },
+   {
+    "frame": 607,
+    "kind": "backhand"
+   },
+   {
+    "frame": 911,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1095,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1533,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1690,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1835,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1977,
+    "kind": "forehand"
+   },
+   {
+    "frame": 2124,
+    "kind": "backhand"
+   },
+   {
+    "frame": 2306,
+    "kind": "forehand"
+   },
+   {
+    "frame": 2497,
+    "kind": "backhand"
+   },
+   {
+    "frame": 2684,
+    "kind": "forehand"
+   },
+   {
+    "frame": 2848,
+    "kind": "backhand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001682_0000": [
+   {
+    "frame": 90,
+    "kind": "forehand"
+   },
+   {
+    "frame": 226,
+    "kind": "backhand"
+   },
+   {
+    "frame": 918,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001682_0729": [
+   {
+    "frame": 206,
+    "kind": "backhand"
+   },
+   {
+    "frame": 371,
+    "kind": "backhand"
+   },
+   {
+    "frame": 587,
+    "kind": "forehand"
+   },
+   {
+    "frame": 796,
+    "kind": "backhand"
+   },
+   {
+    "frame": 966,
+    "kind": "forehand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001740_0000": [
+   {
+    "frame": 361,
+    "kind": "forehand"
+   },
+   {
+    "frame": 516,
+    "kind": "forehand"
+   },
+   {
+    "frame": 633,
+    "kind": "backhand"
+   },
+   {
+    "frame": 825,
+    "kind": "backhand"
+   },
+   {
+    "frame": 990,
+    "kind": "forehand"
+   },
+   {
+    "frame": 1149,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1331,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1506,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1660,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1809,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1997,
+    "kind": "forehand"
+   },
+   {
+    "frame": 2538,
+    "kind": "forehand"
+   },
+   {
+    "frame": 2684,
+    "kind": "backhand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001798_0185": [
+   {
+    "frame": 160,
+    "kind": "backhand"
+   },
+   {
+    "frame": 345,
+    "kind": "forehand"
+   },
+   {
+    "frame": 492,
+    "kind": "backhand"
+   },
+   {
+    "frame": 633,
+    "kind": "backhand"
+   },
+   {
+    "frame": 793,
+    "kind": "forehand"
+   },
+   {
+    "frame": 936,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1301,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1462,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1609,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1771,
+    "kind": "backhand"
+   },
+   {
+    "frame": 1913,
+    "kind": "forehand"
+   },
+   {
+    "frame": 2087,
+    "kind": "backhand"
+   },
+   {
+    "frame": 2235,
+    "kind": "backhand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001856_0255": [
+   {
+    "frame": 159,
+    "kind": "forehand"
+   },
+   {
+    "frame": 310,
+    "kind": "forehand"
+   },
+   {
+    "frame": 460,
+    "kind": "backhand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001856_0747": [
+   {
+    "frame": 300,
+    "kind": "backhand"
+   },
+   {
+    "frame": 439,
+    "kind": "backhand"
+   },
+   {
+    "frame": 663,
+    "kind": "backhand"
+   },
+   {
+    "frame": 859,
+    "kind": "forehand"
+   },
+   {
+    "frame": 988,
+    "kind": "backhand"
+   }
+  ],
+  "ct2_01_23_2026_17_00_court2_001856_1429": [
+   {
+    "frame": 173,
+    "kind": "forehand"
+   },
+   {
+    "frame": 316,
+    "kind": "backhand"
+   },
+   {
+    "frame": 471,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_000288_0024": [
+   {
+    "frame": 133,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_000288_0152": [],
+  "ct_02_25_02_25_2026_16_30_court1_000288_0240": [],
+  "ct_02_25_02_25_2026_16_30_court1_000306_0000": [
+   {
+    "frame": 127,
+    "kind": "forehand"
+   },
+   {
+    "frame": 254,
+    "kind": "forehand"
+   },
+   {
+    "frame": 525,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_000324_0000": [
+   {
+    "frame": 29,
+    "kind": "backhand"
+   },
+   {
+    "frame": 335,
+    "kind": "backhand"
+   },
+   {
+    "frame": 459,
+    "kind": "backhand"
+   },
+   {
+    "frame": 605,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_000360_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_000378_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_000468_0134": [],
+  "ct_02_25_02_25_2026_16_30_court1_000594_0120": [],
+  "ct_02_25_02_25_2026_16_30_court1_000612_0055": [
+   {
+    "frame": 15,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_000684_0102": [
+   {
+    "frame": 53,
+    "kind": "forehand"
+   },
+   {
+    "frame": 152,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_000684_0251": [],
+  "ct_02_25_02_25_2026_16_30_court1_000702_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_000720_0078": [
+   {
+    "frame": 97,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_000738_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_000738_0273": [],
+  "ct_02_25_02_25_2026_16_30_court1_000756_0000": [
+   {
+    "frame": 176,
+    "kind": "forehand"
+   },
+   {
+    "frame": 321,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_000882_0032": [
+   {
+    "frame": 305,
+    "kind": "forehand"
+   },
+   {
+    "frame": 447,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_000900_0304": [],
+  "ct_02_25_02_25_2026_16_30_court1_000918_0458": [],
+  "ct_02_25_02_25_2026_16_30_court1_000936_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_000936_0212": [
+   {
+    "frame": 318,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_000972_0000": [
+   {
+    "frame": 318,
+    "kind": "forehand"
+   },
+   {
+    "frame": 494,
+    "kind": "forehand"
+   },
+   {
+    "frame": 572,
+    "kind": "forehand"
+   },
+   {
+    "frame": 691,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_000972_0485": [],
+  "ct_02_25_02_25_2026_16_30_court1_000990_0224": [
+   {
+    "frame": 327,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001008_0489": [],
+  "ct_02_25_02_25_2026_16_30_court1_001044_0000": [
+   {
+    "frame": 82,
+    "kind": "forehand"
+   },
+   {
+    "frame": 188,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001044_0197": [],
+  "ct_02_25_02_25_2026_16_30_court1_001044_0326": [],
+  "ct_02_25_02_25_2026_16_30_court1_001044_0513": [
+   {
+    "frame": 103,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001062_0250": [],
+  "ct_02_25_02_25_2026_16_30_court1_001080_0125": [
+   {
+    "frame": 195,
+    "kind": "forehand"
+   },
+   {
+    "frame": 303,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001098_0374": [],
+  "ct_02_25_02_25_2026_16_30_court1_001134_0252": [],
+  "ct_02_25_02_25_2026_16_30_court1_001188_0047": [
+   {
+    "frame": 62,
+    "kind": "forehand"
+   },
+   {
+    "frame": 282,
+    "kind": "forehand"
+   },
+   {
+    "frame": 567,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001206_0000": [
+   {
+    "frame": 133,
+    "kind": "forehand"
+   },
+   {
+    "frame": 184,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001206_0362": [],
+  "ct_02_25_02_25_2026_16_30_court1_001224_0000": [
+   {
+    "frame": 267,
+    "kind": "forehand"
+   },
+   {
+    "frame": 401,
+    "kind": "forehand"
+   },
+   {
+    "frame": 699,
+    "kind": "backhand"
+   },
+   {
+    "frame": 786,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001296_0416": [],
+  "ct_02_25_02_25_2026_16_30_court1_001458_0035": [],
+  "ct_02_25_02_25_2026_16_30_court1_001548_0110": [],
+  "ct_02_25_02_25_2026_16_30_court1_001548_0334": [],
+  "ct_02_25_02_25_2026_16_30_court1_001566_0052": [
+   {
+    "frame": 200,
+    "kind": "backhand"
+   },
+   {
+    "frame": 275,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001584_0000": [
+   {
+    "frame": 86,
+    "kind": "forehand"
+   },
+   {
+    "frame": 395,
+    "kind": "forehand"
+   },
+   {
+    "frame": 695,
+    "kind": "backhand"
+   },
+   {
+    "frame": 790,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001584_0537": [
+   {
+    "frame": 72,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001602_0000": [
+   {
+    "frame": 17,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001620_0000": [
+   {
+    "frame": 478,
+    "kind": "backhand"
+   },
+   {
+    "frame": 572,
+    "kind": "forehand"
+   },
+   {
+    "frame": 836,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001638_0009": [],
+  "ct_02_25_02_25_2026_16_30_court1_001638_0075": [
+   {
+    "frame": 140,
+    "kind": "forehand"
+   },
+   {
+    "frame": 334,
+    "kind": "forehand"
+   },
+   {
+    "frame": 476,
+    "kind": "forehand"
+   },
+   {
+    "frame": 775,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001656_0000": [
+   {
+    "frame": 54,
+    "kind": "backhand"
+   },
+   {
+    "frame": 229,
+    "kind": "backhand"
+   },
+   {
+    "frame": 345,
+    "kind": "backhand"
+   },
+   {
+    "frame": 881,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001674_0000": [
+   {
+    "frame": 152,
+    "kind": "forehand"
+   },
+   {
+    "frame": 355,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001710_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_001710_0292": [
+   {
+    "frame": 58,
+    "kind": "backhand"
+   },
+   {
+    "frame": 179,
+    "kind": "backhand"
+   },
+   {
+    "frame": 297,
+    "kind": "backhand"
+   },
+   {
+    "frame": 391,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001728_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_001728_0128": [
+   {
+    "frame": 83,
+    "kind": "forehand"
+   },
+   {
+    "frame": 200,
+    "kind": "backhand"
+   },
+   {
+    "frame": 394,
+    "kind": "forehand"
+   },
+   {
+    "frame": 533,
+    "kind": "forehand"
+   },
+   {
+    "frame": 750,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001746_0000": [
+   {
+    "frame": 63,
+    "kind": "backhand"
+   },
+   {
+    "frame": 257,
+    "kind": "forehand"
+   },
+   {
+    "frame": 356,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001764_0000": [
+   {
+    "frame": 128,
+    "kind": "backhand"
+   },
+   {
+    "frame": 464,
+    "kind": "backhand"
+   },
+   {
+    "frame": 559,
+    "kind": "backhand"
+   },
+   {
+    "frame": 777,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001782_0000": [
+   {
+    "frame": 494,
+    "kind": "backhand"
+   },
+   {
+    "frame": 711,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001800_0439": [
+   {
+    "frame": 27,
+    "kind": "forehand"
+   },
+   {
+    "frame": 142,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001836_0533": [],
+  "ct_02_25_02_25_2026_16_30_court1_001854_0000": [
+   {
+    "frame": 174,
+    "kind": "backhand"
+   },
+   {
+    "frame": 284,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001872_0207": [
+   {
+    "frame": 9,
+    "kind": "forehand"
+   },
+   {
+    "frame": 121,
+    "kind": "backhand"
+   },
+   {
+    "frame": 248,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001890_0000": [
+   {
+    "frame": 385,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001890_0367": [
+   {
+    "frame": 46,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001944_0449": [
+   {
+    "frame": 25,
+    "kind": "forehand"
+   },
+   {
+    "frame": 133,
+    "kind": "forehand"
+   },
+   {
+    "frame": 202,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001962_0167": [
+   {
+    "frame": 10,
+    "kind": "backhand"
+   },
+   {
+    "frame": 99,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001980_0291": [
+   {
+    "frame": 19,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_001980_0418": [
+   {
+    "frame": 21,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_002034_0000": [
+   {
+    "frame": 36,
+    "kind": "backhand"
+   },
+   {
+    "frame": 286,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_002322_0489": [],
+  "ct_02_25_02_25_2026_16_30_court1_002340_0000": [
+   {
+    "frame": 258,
+    "kind": "backhand"
+   },
+   {
+    "frame": 388,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_002340_0450": [],
+  "ct_02_25_02_25_2026_16_30_court1_002358_0000": [
+   {
+    "frame": 109,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_002376_0002": [],
+  "ct_02_25_02_25_2026_16_30_court1_002376_0118": [],
+  "ct_02_25_02_25_2026_16_30_court1_002394_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_002412_0029": [
+   {
+    "frame": 147,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_002412_0153": [],
+  "ct_02_25_02_25_2026_16_30_court1_002412_0469": [],
+  "ct_02_25_02_25_2026_16_30_court1_002430_0385": [
+   {
+    "frame": 17,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_002448_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_002448_0144": [],
+  "ct_02_25_02_25_2026_16_30_court1_002448_0458": [
+   {
+    "frame": 41,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_002466_0444": [],
+  "ct_02_25_02_25_2026_16_30_court1_002484_0000": [
+   {
+    "frame": 267,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_002520_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_002520_0428": [],
+  "ct_02_25_02_25_2026_16_30_court1_002538_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_002538_0315": [],
+  "ct_02_25_02_25_2026_16_30_court1_002538_0490": [],
+  "ct_02_25_02_25_2026_16_30_court1_002556_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_002556_0448": [],
+  "ct_02_25_02_25_2026_16_30_court1_002592_0020": [],
+  "ct_02_25_02_25_2026_16_30_court1_002592_0223": [],
+  "ct_02_25_02_25_2026_16_30_court1_002592_0310": [
+   {
+    "frame": 4,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_002592_0467": [],
+  "ct_02_25_02_25_2026_16_30_court1_002610_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_002646_0112": [],
+  "ct_02_25_02_25_2026_16_30_court1_002646_0201": [],
+  "ct_02_25_02_25_2026_16_30_court1_002664_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_002682_0129": [],
+  "ct_02_25_02_25_2026_16_30_court1_002700_0260": [],
+  "ct_02_25_02_25_2026_16_30_court1_002718_0094": [],
+  "ct_02_25_02_25_2026_16_30_court1_002736_0110": [
+   {
+    "frame": 230,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_002754_0183": [],
+  "ct_02_25_02_25_2026_16_30_court1_002772_0097": [],
+  "ct_02_25_02_25_2026_16_30_court1_002772_0279": [],
+  "ct_02_25_02_25_2026_16_30_court1_002772_0494": [
+   {
+    "frame": 65,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_002790_0202": [],
+  "ct_02_25_02_25_2026_16_30_court1_002808_0019": [],
+  "ct_02_25_02_25_2026_16_30_court1_002826_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_002844_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_002844_0364": [],
+  "ct_02_25_02_25_2026_16_30_court1_002862_0310": [],
+  "ct_02_25_02_25_2026_16_30_court1_002862_0462": [],
+  "ct_02_25_02_25_2026_16_30_court1_002880_0519": [],
+  "ct_02_25_02_25_2026_16_30_court1_002898_0000": [
+   {
+    "frame": 96,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_002898_0221": [],
+  "ct_02_25_02_25_2026_16_30_court1_002916_0056": [
+   {
+    "frame": 305,
+    "kind": "forehand"
+   },
+   {
+    "frame": 415,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_002916_0410": [],
+  "ct_02_25_02_25_2026_16_30_court1_002952_0243": [
+   {
+    "frame": 195,
+    "kind": "forehand"
+   },
+   {
+    "frame": 305,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_002970_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_002970_0180": [
+   {
+    "frame": 113,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_002988_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_003078_0317": [
+   {
+    "frame": 233,
+    "kind": "forehand"
+   },
+   {
+    "frame": 276,
+    "kind": "backhand"
+   },
+   {
+    "frame": 336,
+    "kind": "forehand"
+   },
+   {
+    "frame": 376,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_003096_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_003114_0059": [
+   {
+    "frame": 178,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_003114_0231": [],
+  "ct_02_25_02_25_2026_16_30_court1_003132_0375": [],
+  "ct_02_25_02_25_2026_16_30_court1_003150_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_003168_0000": [
+   {
+    "frame": 41,
+    "kind": "backhand"
+   },
+   {
+    "frame": 562,
+    "kind": "backhand"
+   },
+   {
+    "frame": 670,
+    "kind": "backhand"
+   },
+   {
+    "frame": 943,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_003186_0000": [
+   {
+    "frame": 661,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_003204_0007": [],
+  "ct_02_25_02_25_2026_16_30_court1_003240_0071": [
+   {
+    "frame": 313,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_003258_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_003258_0525": [
+   {
+    "frame": 53,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_003276_0000": [
+   {
+    "frame": 28,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_003312_0041": [
+   {
+    "frame": 733,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_003330_0000": [
+   {
+    "frame": 244,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_003330_0241": [],
+  "ct_02_25_02_25_2026_16_30_court1_003348_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_003348_0174": [
+   {
+    "frame": 59,
+    "kind": "forehand"
+   },
+   {
+    "frame": 481,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_003366_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_003420_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_003420_0202": [
+   {
+    "frame": 66,
+    "kind": "backhand"
+   },
+   {
+    "frame": 140,
+    "kind": "backhand"
+   },
+   {
+    "frame": 366,
+    "kind": "forehand"
+   },
+   {
+    "frame": 501,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_003456_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_003474_0054": [],
+  "ct_02_25_02_25_2026_16_30_court1_003474_0525": [],
+  "ct_02_25_02_25_2026_16_30_court1_003510_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_003510_0171": [],
+  "ct_02_25_02_25_2026_16_30_court1_003510_0447": [
+   {
+    "frame": 199,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_003528_0000": [
+   {
+    "frame": 44,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_003528_0359": [
+   {
+    "frame": 97,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_003546_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_003546_0406": [],
+  "ct_02_25_02_25_2026_16_30_court1_003564_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_003564_0267": [
+   {
+    "frame": 147,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_003582_0000": [
+   {
+    "frame": 928,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_003600_0000": [
+   {
+    "frame": 28,
+    "kind": "forehand"
+   },
+   {
+    "frame": 663,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_003618_0445": [],
+  "ct_02_25_02_25_2026_16_30_court1_003636_0065": [
+   {
+    "frame": 58,
+    "kind": "forehand"
+   },
+   {
+    "frame": 331,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_003636_0400": [],
+  "ct_02_25_02_25_2026_16_30_court1_003654_0000": [
+   {
+    "frame": 723,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_003672_0000": [
+   {
+    "frame": 98,
+    "kind": "forehand"
+   },
+   {
+    "frame": 149,
+    "kind": "backhand"
+   },
+   {
+    "frame": 715,
+    "kind": "backhand"
+   },
+   {
+    "frame": 760,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_003690_0027": [],
+  "ct_02_25_02_25_2026_16_30_court1_004014_0344": [],
+  "ct_02_25_02_25_2026_16_30_court1_004050_0330": [],
+  "ct_02_25_02_25_2026_16_30_court1_004086_0217": [],
+  "ct_02_25_02_25_2026_16_30_court1_004284_0337": [],
+  "ct_02_25_02_25_2026_16_30_court1_004302_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_004302_0243": [],
+  "ct_02_25_02_25_2026_16_30_court1_004320_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_004320_0428": [
+   {
+    "frame": 103,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004338_0000": [
+   {
+    "frame": 294,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004356_0000": [
+   {
+    "frame": 657,
+    "kind": "forehand"
+   },
+   {
+    "frame": 913,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004374_0000": [
+   {
+    "frame": 13,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004392_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_004392_0536": [],
+  "ct_02_25_02_25_2026_16_30_court1_004428_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_004428_0411": [
+   {
+    "frame": 51,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004446_0075": [
+   {
+    "frame": 451,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004464_0061": [
+   {
+    "frame": 575,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004518_0086": [
+   {
+    "frame": 19,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004536_0041": [
+   {
+    "frame": 149,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004536_0278": [
+   {
+    "frame": 216,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004590_0154": [],
+  "ct_02_25_02_25_2026_16_30_court1_004590_0411": [
+   {
+    "frame": 99,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004608_0189": [
+   {
+    "frame": 106,
+    "kind": "forehand"
+   },
+   {
+    "frame": 211,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004608_0419": [],
+  "ct_02_25_02_25_2026_16_30_court1_004626_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_004626_0256": [],
+  "ct_02_25_02_25_2026_16_30_court1_004626_0477": [],
+  "ct_02_25_02_25_2026_16_30_court1_004644_0108": [],
+  "ct_02_25_02_25_2026_16_30_court1_004644_0333": [],
+  "ct_02_25_02_25_2026_16_30_court1_004662_0000": [
+   {
+    "frame": 294,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004662_0262": [],
+  "ct_02_25_02_25_2026_16_30_court1_004680_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_004680_0195": [
+   {
+    "frame": 197,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004698_0035": [],
+  "ct_02_25_02_25_2026_16_30_court1_004698_0267": [],
+  "ct_02_25_02_25_2026_16_30_court1_004698_0393": [
+   {
+    "frame": 26,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004716_0268": [],
+  "ct_02_25_02_25_2026_16_30_court1_004716_0476": [
+   {
+    "frame": 90,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004734_0121": [],
+  "ct_02_25_02_25_2026_16_30_court1_004752_0000": [
+   {
+    "frame": 426,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004788_0065": [],
+  "ct_02_25_02_25_2026_16_30_court1_004788_0378": [],
+  "ct_02_25_02_25_2026_16_30_court1_004806_0115": [
+   {
+    "frame": 675,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004824_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_004824_0293": [
+   {
+    "frame": 301,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004842_0005": [],
+  "ct_02_25_02_25_2026_16_30_court1_004842_0168": [],
+  "ct_02_25_02_25_2026_16_30_court1_004842_0304": [],
+  "ct_02_25_02_25_2026_16_30_court1_004860_0151": [],
+  "ct_02_25_02_25_2026_16_30_court1_004860_0446": [
+   {
+    "frame": 194,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004878_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_004878_0382": [
+   {
+    "frame": 111,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004914_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_004914_0159": [
+   {
+    "frame": 172,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004932_0450": [
+   {
+    "frame": 88,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004968_0167": [],
+  "ct_02_25_02_25_2026_16_30_court1_004968_0400": [],
+  "ct_02_25_02_25_2026_16_30_court1_004986_0000": [
+   {
+    "frame": 26,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_004986_0383": [],
+  "ct_02_25_02_25_2026_16_30_court1_004986_0481": [
+   {
+    "frame": 81,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_005004_0000": [
+   {
+    "frame": 470,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_005040_0000": [
+   {
+    "frame": 73,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_005058_0046": [],
+  "ct_02_25_02_25_2026_16_30_court1_005058_0268": [
+   {
+    "frame": 162,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_005076_0000": [
+   {
+    "frame": 321,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_005094_0246": [
+   {
+    "frame": 67,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_005112_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_005112_0292": [],
+  "ct_02_25_02_25_2026_16_30_court1_005148_0051": [
+   {
+    "frame": 24,
+    "kind": "forehand"
+   },
+   {
+    "frame": 119,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_005184_0000": [
+   {
+    "frame": 490,
+    "kind": "backhand"
+   },
+   {
+    "frame": 937,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_005220_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_005220_0270": [],
+  "ct_02_25_02_25_2026_16_30_court1_005220_0449": [],
+  "ct_02_25_02_25_2026_16_30_court1_005238_0000": [
+   {
+    "frame": 298,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_005238_0256": [],
+  "ct_02_25_02_25_2026_16_30_court1_005238_0477": [],
+  "ct_02_25_02_25_2026_16_30_court1_005256_0094": [],
+  "ct_02_25_02_25_2026_16_30_court1_005256_0258": [
+   {
+    "frame": 219,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_005274_0128": [],
+  "ct_02_25_02_25_2026_16_30_court1_005274_0417": [],
+  "ct_02_25_02_25_2026_16_30_court1_005292_0096": [],
+  "ct_02_25_02_25_2026_16_30_court1_005292_0286": [],
+  "ct_02_25_02_25_2026_16_30_court1_005292_0356": [],
+  "ct_02_25_02_25_2026_16_30_court1_005310_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_005472_0471": [],
+  "ct_02_25_02_25_2026_16_30_court1_005490_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_005490_0114": [],
+  "ct_02_25_02_25_2026_16_30_court1_005508_0298": [],
+  "ct_02_25_02_25_2026_16_30_court1_005526_0069": [],
+  "ct_02_25_02_25_2026_16_30_court1_005562_0009": [],
+  "ct_02_25_02_25_2026_16_30_court1_005562_0089": [],
+  "ct_02_25_02_25_2026_16_30_court1_005562_0418": [],
+  "ct_02_25_02_25_2026_16_30_court1_005580_0135": [
+   {
+    "frame": 51,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_005598_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_005598_0078": [],
+  "ct_02_25_02_25_2026_16_30_court1_005598_0313": [
+   {
+    "frame": 117,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_005598_0486": [],
+  "ct_02_25_02_25_2026_16_30_court1_005616_0315": [],
+  "ct_02_25_02_25_2026_16_30_court1_005634_0045": [],
+  "ct_02_25_02_25_2026_16_30_court1_005634_0264": [],
+  "ct_02_25_02_25_2026_16_30_court1_005634_0508": [],
+  "ct_02_25_02_25_2026_16_30_court1_005652_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_005652_0076": [
+   {
+    "frame": 6,
+    "kind": "forehand"
+   },
+   {
+    "frame": 59,
+    "kind": "backhand"
+   },
+   {
+    "frame": 491,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_005670_0146": [],
+  "ct_02_25_02_25_2026_16_30_court1_005670_0280": [],
+  "ct_02_25_02_25_2026_16_30_court1_005670_0472": [
+   {
+    "frame": 54,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_005688_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_005688_0288": [],
+  "ct_02_25_02_25_2026_16_30_court1_005706_0059": [],
+  "ct_02_25_02_25_2026_16_30_court1_005706_0204": [],
+  "ct_02_25_02_25_2026_16_30_court1_005706_0419": [],
+  "ct_02_25_02_25_2026_16_30_court1_005742_0480": [],
+  "ct_02_25_02_25_2026_16_30_court1_005760_0000": [
+   {
+    "frame": 190,
+    "kind": "backhand"
+   },
+   {
+    "frame": 560,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_005778_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_005778_0145": [
+   {
+    "frame": 490,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_005796_0408": [],
+  "ct_02_25_02_25_2026_16_30_court1_005814_0000": [
+   {
+    "frame": 504,
+    "kind": "backhand"
+   },
+   {
+    "frame": 580,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_005832_0008": [],
+  "ct_02_25_02_25_2026_16_30_court1_005832_0485": [],
+  "ct_02_25_02_25_2026_16_30_court1_005850_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_005868_0127": [
+   {
+    "frame": 735,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_005886_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_005886_0422": [],
+  "ct_02_25_02_25_2026_16_30_court1_005922_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_005922_0164": [],
+  "ct_02_25_02_25_2026_16_30_court1_005958_0000": [
+   {
+    "frame": 41,
+    "kind": "forehand"
+   },
+   {
+    "frame": 170,
+    "kind": "forehand"
+   },
+   {
+    "frame": 415,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_005976_0000": [
+   {
+    "frame": 34,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_006174_0018": [],
+  "ct_02_25_02_25_2026_16_30_court1_006192_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_006192_0201": [
+   {
+    "frame": 315,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_006210_0069": [
+   {
+    "frame": 125,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_006210_0214": [],
+  "ct_02_25_02_25_2026_16_30_court1_006228_0000": [
+   {
+    "frame": 187,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_006246_0063": [],
+  "ct_02_25_02_25_2026_16_30_court1_006246_0175": [],
+  "ct_02_25_02_25_2026_16_30_court1_006264_0110": [],
+  "ct_02_25_02_25_2026_16_30_court1_006264_0190": [],
+  "ct_02_25_02_25_2026_16_30_court1_006336_0020": [
+   {
+    "frame": 746,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_006354_0090": [],
+  "ct_02_25_02_25_2026_16_30_court1_006354_0225": [
+   {
+    "frame": 156,
+    "kind": "forehand"
+   },
+   {
+    "frame": 314,
+    "kind": "forehand"
+   },
+   {
+    "frame": 539,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_006390_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_006390_0416": [
+   {
+    "frame": 53,
+    "kind": "forehand"
+   },
+   {
+    "frame": 140,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_006408_0297": [
+   {
+    "frame": 39,
+    "kind": "forehand"
+   },
+   {
+    "frame": 140,
+    "kind": "forehand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_006408_0471": [],
+  "ct_02_25_02_25_2026_16_30_court1_006498_0000": [],
+  "ct_02_25_02_25_2026_16_30_court1_006498_0134": [
+   {
+    "frame": 163,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_006498_0392": [],
+  "ct_02_25_02_25_2026_16_30_court1_006534_0167": [
+   {
+    "frame": 146,
+    "kind": "backhand"
+   }
+  ],
+  "ct_02_25_02_25_2026_16_30_court1_006588_0171": [],
+  "ct_02_25_02_25_2026_16_30_court1_006768_0146": []
+ }
+}

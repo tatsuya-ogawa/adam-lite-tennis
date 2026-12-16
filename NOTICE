@@ -1,0 +1,75 @@
+Adam Lite tennis rally (simulation)
+==================================
+
+This repository contains modified copies of, and material derived from, the works
+listed below. Code is under the Apache License 2.0 (LICENSE); trained checkpoints
+and motion data, if included, are under CC BY-NC 4.0 (LICENSE-DATA.md).
+
+Code
+----
+adapt/  - a snapshot of a fork of AdaPT (https://github.com/noitom-robotics/AdaPT),
+          Apache License 2.0, Copyright the AdaPT authors. AdaPT is itself built on
+          mjlab (https://github.com/mujocolab/mjlab), Apache License 2.0,
+          Copyright The MjLab Developers. 33 source files are new (the rally task in
+          adapt/src/mjlab/tasks/rally/, goal_amp.py, the Adam Lite model, and
+          teacher / partner modules in rsl_rl); 23 files from AdaPT were modified
+          (listed below); the rest are unchanged.
+          Modified from AdaPT:
+            adapt/pyproject.toml (adds scipy; pins mujoco 3.12.0 from PyPI, mujoco-warp 3.11.0
+              and warp-lang 1.16.0, and drops the py.mujoco.org nightly index: the policies
+              were trained on mujoco 3.12.0.dev966657100, which is no longer downloadable)
+            adapt/src/mjlab/asset_zoo/robots/unitree_g1/g1_constants.py
+            adapt/src/mjlab/asset_zoo/robots/unitree_g1/xmls/g1_leftracket.xml
+            adapt/src/mjlab/asset_zoo/robots/unitree_g1/xmls/g1_rightracket.xml
+            adapt/src/mjlab/envs/mdp/events.py
+            adapt/src/mjlab/rl/config.py
+            adapt/src/mjlab/rl/vecenv_wrapper.py
+            adapt/src/mjlab/sim/sim.py
+            adapt/src/mjlab/tasks/adapt_tennis/config/g1/env_cfgs.py
+            adapt/src/mjlab/tasks/adapt_tennis/mdp/commands.py
+            adapt/src/mjlab/tasks/adapt_tennis/mdp/observations.py
+            adapt/src/mjlab/tasks/adapt_tennis/mdp/rewards.py
+            adapt/src/mjlab/tasks/adapt_tennis/mdp/terminations.py
+            adapt/src/mjlab/tasks/adapt_tennis/replay_joint_names.py
+            adapt/src/mjlab/tasks/adapt_tennis/stage1_tracking_env_cfg.py
+            adapt/src/mjlab/tasks/tracking/config/g1/__init__.py
+            adapt/src/mjlab/tasks/tracking/mdp/__init__.py
+            adapt/src/mjlab/tasks/tracking/mdp/commands.py
+            adapt/src/mjlab/tasks/tracking/tracking_env_cfg.py
+            adapt/src/rsl_rl_lib/rsl_rl/algorithms/amp_ppo.py
+            adapt/src/rsl_rl_lib/rsl_rl/algorithms/ppo.py
+            adapt/src/rsl_rl_lib/rsl_rl/modules/distribution.py
+            adapt/src/rsl_rl_lib/rsl_rl/runners/amp_on_policy_runner.py
+adapt/src/rsl_rl_lib/ - a modified copy of RSL-RL (https://github.com/leggedrobotics/rsl_rl),
+          BSD 3-Clause License, Copyright (c) ETH Zurich and NVIDIA CORPORATION &
+          AFFILIATES. Its license is kept at adapt/src/rsl_rl_lib/LICENSE.
+
+Robot models
+------------
+PNDbotics Adam Lite MJCF and meshes (adapt/src/mjlab/asset_zoo/robots/pnd_adam/):
+          converted from the Adam Lite description distributed with GMR
+          (assets/pnd_adam_lite), MIT License, Copyright (c) 2023 pndrobotics.
+          Joints and links were renamed and a racket was attached
+          (tools/build_adam_mjcf.py). "PNDbotics" and the logo texture are the
+          property of their owner; no trademark rights are granted.
+Unitree G1 MJCF (adapt/src/mjlab/asset_zoo/robots/unitree_g1/): from mjlab / MuJoCo
+          Menagerie, BSD 3-Clause License, Copyright Unitree Robotics. The racket mesh
+          (23_25deg.stl) comes from AdaPT.
+
+Tools used to make the motion data (not redistributed here)
+-----------------------------------------------------------
+GMR - General Motion Retargeting (https://github.com/YanjieZe/GMR), MIT License.
+GVHMR (https://github.com/zju3dv/GVHMR), research / non-profit use only.
+SMPL-X body model (https://smpl-x.is.tue.mpg.de), Max Planck license, non-commercial
+          research use. The body model itself is not included.
+MotionBricks (NVIDIA GR00T-WholeBodyControl), code Apache-2.0, weights NVIDIA Open
+          Model License - used to generate the running clips that trained the
+          running teacher policy.
+
+Data
+----
+Expert tennis motion is derived from CalTennis
+          (https://huggingface.co/datasets/demalenk/caltennis), CC BY-NC 4.0.
+          Multi-view video -> GVHMR per view -> SMPL-X -> GMR -> Unitree G1 -> Adam Lite.
+          The motion itself is not redistributed. annotations/ lists the session and
+          time span of every clip used, and the clip judgments.

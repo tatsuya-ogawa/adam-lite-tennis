@@ -1,0 +1,17 @@
+# Never publish these
+# the pre-release checklist names local paths and the W&B account
+RELEASE_CHECK.md
+wandb/
+.netrc
+*.zip
+logs/
+videos/
+__pycache__/
+.venv/
+MUJOCO_LOG.TXT
+# body models are licensed separately and must not be redistributed
+**/body_models/
+**/smpl*/
+# not redistributed: rebuilt locally (see annotations/README.md)
+/data/
+/work/
