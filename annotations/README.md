@@ -65,4 +65,4 @@ footwork whole clips.
 GVHMR is not bit-exact between runs, so regenerated clips will differ slightly; the names and times above identify
 the same moments. The pipeline has not been re-run from this folder.
 
-License: CC BY-NC 4.0, like the checkpoints (`../LICENSE-DATA.md`).
+License: CC BY-NC 4.0, like the checkpoints ([`LICENSE-DATA.md`](../LICENSE-DATA.md)).

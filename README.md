@@ -1,5 +1,8 @@
 # Adam Lite Tennis Rally (simulation)
 
+[![Code License: Apache 2.0](https://img.shields.io/badge/Code%20License-Apache%202.0-blue.svg)](LICENSE)
+[![Data & Checkpoints: CC BY-NC 4.0](https://img.shields.io/badge/Data%20%26%20Checkpoints-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE-DATA.md)
+
 A simulated PNDbotics **Adam Lite** humanoid learns to return tennis balls with **both a forehand
 and a backhand**, holding a **0.3 kg racket**, and plays **3-ball rallies** against a ball feeder.
 For every ball it is told **how high over the net** to send the return (0.3–1.8 m) and where to land
@@ -10,7 +13,7 @@ at random).
 This is a personal research project, run **in simulation only** (MuJoCo Warp through
 [mjlab](https://github.com/mujocolab/mjlab)). It has not been tried on a real robot.
 
-日本語の要約は[下](#日本語の要約)にあります。
+A Japanese summary is available in [README.ja.md](README.ja.md).
 
 ---
 
@@ -43,7 +46,7 @@ further:
   model's license could not be confirmed, so it is not included.
 
 As on the G1, the gain on the Adam showed up as a wider range of balls it can still hit after a long
-run, rather than as faster running (`docs/adam_lite_log.md`).
+run, rather than as faster running ([`docs/adam_lite_log.md`](docs/adam_lite_log.md)).
 
 ---
 
@@ -106,11 +109,11 @@ The 10 s test ended the episode before ball 3 had landed, so it understated the 
 
 ### How it was measured
 
-- Tool: `tools/probe_dual_stroke.py`. The forehand policy plays forehand balls, the backhand policy
+- Tool: [`tools/probe_dual_stroke.py`](tools/probe_dual_stroke.py). The forehand policy plays forehand balls, the backhand policy
   plays backhand balls, and `checkpoints/chooser_l2.pt` decides balls near the middle.
 - 512 parallel environments, policy mean action (no exploration noise), ball feeding at its
   end-of-curriculum settings (`PROBE_STEP=1e7`), episodes of 14 s
-  (`ADAPT_RALLY_EPISODE_S=14`) with 3 balls each, 6000 steps. All settings: `configs/eval_rally.env`.
+  (`ADAPT_RALLY_EPISODE_S=14`) with 3 balls each, 6000 steps. All settings: [`configs/eval_rally.env`](configs/eval_rally.env).
 - **Noise:** about **±0.4 points** between repeated runs. Differences smaller than that were not
   treated as improvements on their own; such changes were adopted only when a side measure improved
   (far balls, racket height, posture).
@@ -247,7 +250,7 @@ that stack. On it the evaluation below gives 89.3 (logged 89.3). Do not upgrade 
 
 ### Evaluate the released pair (tested from this folder)
 
-Rally test, 14 s episodes, 3 balls, net-clearance heights asked at random (0.3-1.8 m):
+Rally test, 14 s episodes, 3 balls, net-clearance heights asked at random (0.3–1.8 m):
 
 ```bash
 cd adapt && env -u ADAPT_RALLY_RUNAROUND_Y $(grep -v '^#' ../configs/eval_rally.env) MUJOCO_GL=egl \
@@ -255,7 +258,7 @@ cd adapt && env -u ADAPT_RALLY_RUNAROUND_Y $(grep -v '^#' ../configs/eval_rally.
   ../checkpoints/fh_rm03nc2_46987.pt ../checkpoints/bh_rm03nc2_57970.pt 6000 dual
 ```
 
-This reproduces the logged landing rate of 89.3 (mean over balls 1-3, run-to-run noise about +-0.4).
+This reproduces the logged landing rate of 89.3 (mean over balls 1–3, run-to-run noise about ±0.4).
 From a fresh copy of this folder, with plain `uv sync` on the locked stack and only the three released
 checkpoints present, it gave 89.3 (88 / 89 / 91); two earlier runs gave 89.0 (87 / 90 / 90 on the
 training machine's mujoco build, 88 / 89 / 90 on stable mujoco 3.12.0). `configs/eval_rally.env` holds
@@ -283,15 +286,15 @@ The environment also needs the expert motion under `data/` and a few auxiliary c
 `configs/*.env`. The expert motion is not redistributed (it is derived from CalTennis videos). Instead,
 `annotations/` lists every clip the policies were trained on with its CalTennis session and time span,
 plus the swing judgments used to choose them, so the clips can be cut again with the tools in `tools/`
-(see `annotations/README.md`).
+(see [`annotations/README.md`](annotations/README.md)).
 
 ## License
 
-- **Code:** Apache License 2.0 (`LICENSE`), the same as AdaPT and mjlab. `adapt/src/rsl_rl_lib/` keeps
+- **Code:** Apache License 2.0 ([`LICENSE`](LICENSE)), the same as AdaPT and mjlab. `adapt/src/rsl_rl_lib/` keeps
   its BSD 3-Clause license.
-- **Checkpoints, annotations and videos:** CC BY-NC 4.0 (`LICENSE-DATA.md`); the checkpoints are derived from
+- **Checkpoints, annotations and videos:** CC BY-NC 4.0 ([`LICENSE-DATA.md`](LICENSE-DATA.md)); the checkpoints are derived from
   CalTennis (CC BY-NC 4.0).
-- Third-party notices: `NOTICE`.
+- Third-party notices: [`NOTICE`](NOTICE).
 
 ## Acknowledgements
 
@@ -310,7 +313,7 @@ plus the swing judgments used to choose them, so the clips can be cut again with
 The human motion was estimated with the SMPL-X body model; its license asks publications that use it
 to cite:
 
-```
+```bibtex
 @inproceedings{SMPL-X:2019,
   title = {Expressive Body Capture: 3D Hands, Face, and Body from a Single Image},
   author = {Pavlakos, Georgios and Choutas, Vasileios and Ghorbani, Nima and Bolkart, Timo and Osman, Ahmed A. A. and Tzionas, Dimitrios and Black, Michael J.},
@@ -321,7 +324,7 @@ to cite:
 
 If you use AdaPT, please cite:
 
-```
+```bibtex
 @article{huang2026adapt,
   title={Towards Professional Tennis Styles for Humanoid Robots with Adaptive Motion Planning and Tracking},
   author={Tao Huang and others},
@@ -329,32 +332,3 @@ If you use AdaPT, please cite:
   year={2026}
 }
 ```
-
----
-
-## 日本語の要約
-
-シミュレーション上の人型ロボット PNDbotics Adam Lite に、0.3 kg のラケットを持たせて、テニスの
-フォアハンドとバックハンドを強化学習で覚えさせ、球出しを相手に 3 球のラリーをさせた個人研究です。
-1 球ごとに「ネットの上をどの高さで通すか（0.3〜1.8 m）」と着地点を指示します。
-
-- **結果:** 公開するのはフォア rm03nc2 46987 + バック rm03nc2 57970 の組です。14 秒テスト（1 エピソード 3 球）で、
-  出た球のうち相手コートに入った割合は、高さをランダムに頼んで 89.3%、0.4 m を頼んで 87.0%（ネット 3.3%）、
-  1.4 m を頼んで 90.7%。実際に通った高さは 0.6〜0.7 m と 1.4〜1.5 m。測定の揺れは ±0.4 点ほど。
-  動画は `media/` にあります（0.4 m と 1.4 m を頼んだ 3 球ラリー、各 30 秒）。
-- **仕組み:** フォアとバックは別々の方策で、相手の打ち方の球は凍結した前の方策が打つ「混合ラリー」で
-  学習しました。真ん中付近の球は小さな打ち分け器（MLP）がどちらで打つかを決めます。お手本の動きは
-  CalTennis の動画から推定・リターゲットしたもので、AMP の判別器を 3 つ（スイング中の上半身、脚、
-  打った後の待ち姿勢）使っています。フォアはラケットが床を押したらエピソード終了、行動の std には
-  下限を設けました。ラケットの重さは 0.1 → 0.2 → 0.3 kg と段階的に学び直しました（学び直さないと 54.0）。
-- **限界:** シミュレーションのみで、実機では検証していません。相手の選手はおらず、球出しと、学習中は
-  凍結した方策が相手役です。球とラケットの接触は解析的に計算し、ロボットは球の反動を受けません。
-  空気抵抗は実際の球の約 1.8 倍、打球は逆回転で、速さは届く上限の 6 割ほどです。
-  足首ロールのトルクは公開 MJCF の 12 Nm に対し 50 Nm を使っています。同じ設定の学習は続いていて、
-  後の段のほうが良ければ差し替えることがあります。
-- **なぜ Adam Lite か:** 最初は Unitree G1 で始めました（その時期の手順は `docs/base_recipe.md`。G1 のチェックポイントと記録本体は
-  含めていません）。G1 では遠い球に間に合わせるのが一番の難所で（後半の作業の多くが遠い球と走る速さ）、もっと届く大きい人型を探しました。体を大きくしても走る速さは
-  脚の長さの平方根ほどしか伸びず、得られるのは主に届く範囲です。候補の Unitree H2 と Adam Lite を同じ手順で試し、
-  お手本の追従（位置誤差 0.559 対 0.70〜0.74）でもラリー初期の 1 球目の成功（45% 対 33%）でも Adam が上でした。
-  Adam のモデルは MIT ライセンスで公開できます（H2 のモデルはライセンスが確かめられず外しました）。
-- 詳しい経緯は [`docs/adam_lite_log.md`](docs/adam_lite_log.md) にあります。
